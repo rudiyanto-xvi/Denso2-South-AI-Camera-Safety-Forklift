@@ -1,0 +1,14 @@
+{
+    "camera_1": "video testing/camera_1_milkrun_set_coords.mp4",
+    "camera_2": "video testing/camera_2_milkrun_set_coords.mp4",
+    "camera_3": "video testing/camera_4_milkrun_set_coords.mp4",
+    "camera_4": "video testing/milkrun_camera_4.mp4",
+    "camera_5": "video testing/camera_5_milkrun_set_coords.mp4",
+    "camera_6": "video testing/camera_6_milkrun_set_coords.mp4",
+
+    "camera_1": "rtsp://admin:4d4pt1v3@192.168.100.11/h265/camera_1",
+    "camera_2": "rtsp://admin:4d4pt1v3@192.168.100.12/h265/camera_2",
+    "camera_3": "rtsp://admin:4d4pt1v3@192.168.100.13/h265/camera_4",
+    "camera_4": "rtsp://admin:4d4pt1v3@192.168.100.14/h265/camera_3",
+    "timestamp": "2026-10-12 08:56:18"
+}

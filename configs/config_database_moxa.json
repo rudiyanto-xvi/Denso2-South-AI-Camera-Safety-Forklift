@@ -1,0 +1,8 @@
+{
+    "db_host": "127.0.0.1",
+    "db_port": "1433",
+    "db_user": "sa",
+    "db_password": "aas",
+    "db_name": "DB_DENSO2_MOXA_BUS_AC",
+    "timestamp": "2026-12-13 01:38:58"
+}

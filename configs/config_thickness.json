@@ -1,0 +1,17 @@
+{
+    "dt_font_scale": 0.8,
+    "dt_thickness": 1,
+    "dt_transparency": 0.7,
+    "dt_color_r": 0,
+    "dt_color_g": 0,
+    "dt_color_b": 0,
+    "dt_margin": 20,
+    "dt_padding": 15,
+    "dash_length": 14,
+    "space_length": 10,
+    "confidence_threshold": 0.75,
+    "iou_threshold": 0.5,
+    "delay_seatbelt_after": 5,
+    "delay_violation_after": 5,
+    "timestamp": "2026-11-30 08:50:04"
+}

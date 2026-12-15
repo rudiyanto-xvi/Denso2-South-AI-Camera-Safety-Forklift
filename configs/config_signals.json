@@ -1,0 +1,19 @@
+{
+    "devices": {
+            "db_general": "BUS_AC_DB_GENERAL",
+            "db_moxa": "BUS_AC_DB_MOXA",
+            "conn_moxa_zone": "BUS_AC_MOXA_ZONE",
+            "conn_moxa_flt_A": "BUS_AC_MOXA_FORKLIFT_A",
+            "conn_moxa_flt_B": "BUS_AC_MOXA_FORKLIFT_B",
+            "rotary_zone_A": "BUS_AC_ROTARY_ZONE_A",
+            "rotary_leader": "BUS_AC_ROTARY_LEADER",
+            "seatbelt_flt_A": "BUS_AC_SEAT_BELT_FLT_A",
+            "rotary_flt_A": "BUS_AC_ROTARY_FLT_A",
+            "stopping_flt_A": "BUS_AC_STOPPING_FLT_A",
+            "seatbelt_flt_B": "BUS_AC_SEAT_BELT_FLT_B",
+            "rotary_flt_B": "BUS_AC_ROTARY_FLT_B",
+            "stopping_flt_B": "BUS_AC_STOPPING_FLT_B",
+            "all_cameras": "BUS_AC_STATUS_ALL_CAM",
+            "internet_smtp": "BUS_AC_STATUS_INTERNET_SMTP"
+    }
+}

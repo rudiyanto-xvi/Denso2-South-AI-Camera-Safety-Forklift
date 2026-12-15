@@ -1,0 +1,48 @@
+# Video files (large binary)
+video testing/
+RECORD_VIDEO/
+SAVE_VIDEO/
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.wmv
+*.flv
+*.webm
+
+history/
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.wmv
+*.flv
+*.webm
+*.jpg
+*.png
+*.jpeg
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Build artifacts
+build/
+dist/
+*.zip
+*.egg-info/
+
+# Sensitive keys & licenses
+licenses/private_key.pem
+licenses/*/private_key.pem
+licenses/*.lic
+licenses/*/*.lic
+config/config.ini
+
+# IDE
+.vscode/
+.idea/
+
+database/
+*.sql
